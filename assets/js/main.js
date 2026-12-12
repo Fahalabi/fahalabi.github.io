@@ -187,7 +187,7 @@
       const title = trigger.dataset.awardTitle || 'Recognition';
       dialogTitle.textContent = title;
       dialogImage.src = trigger.dataset.awardSrc;
-      dialogImage.alt = `${title} certificate awarded to Farooq Halabi`;
+      dialogImage.alt = `${title} certificate awarded to Farok Halabi`;
       try {
         dialog.showModal();
         awardTrigger = trigger;
